@@ -1,0 +1,17 @@
+name: novel-engine-v4
+display_name: 小说创作引擎（旗舰全能版）
+display_name_en: Novel Engine Flagship
+version: 4.0.0
+author: "tanghongping168-commits"
+license: "UNLICENSED (SEE LICENSE IN LICENSE)"
+description: "中文网文与小说创作。用于开书立项、世界观、人设、大纲、黄金三章、写正文、续写连载、卡文、旧稿接管、伏笔与知情范围、扩写插章、审稿精修、去AI味、完本、网文书测与改编评估。支持微型至百万字项目。纯广告、新闻、论文及普通文档润色不触发。"
+description_zh: "从一句灵感到完本。分篇幅与题材写作，按作者声线修稿，追踪人物、线索、版本与读者反馈。"
+description_en: "Plan, draft, revise and track Chinese web fiction, from flash stories to long serials."
+examples_zh:
+  - "接着上一章写，只用阿莹已经知道的消息。"
+  - "审这篇短篇，标出最先走神的地方，先别改稿。"
+  - "给这个仙侠点子找出三种不同代价，试写最难选择的一场。"
+examples_en:
+  - "Continue my Chinese serial from the last scene."
+  - "Review the ending without rewriting it."
+  - "Test three different costs for this fantasy premise."
